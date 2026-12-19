@@ -1,6 +1,6 @@
 /* Public shell only. Never cache pages, /api, auth routes, media, or library data. */
-const CACHE = 'dimagine-pwa-v1';
-const SHELL = ['/offline.html', '/icons/icon-192.png', '/icons/icon-512.png'];
+const CACHE = 'dimagine-pwa-v2';
+const SHELL = ['/offline.html', '/icons/icon-192.png?v=sunset', '/icons/icon-512.png?v=sunset'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));

@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+- Use a sunset cat icon for browser tabs and installed apps.
+
 ## [0.1.0] - 2026-11-25
 
 - Keep the page canvas, top and bottom bars, and browser theme color on one opaque theme color.

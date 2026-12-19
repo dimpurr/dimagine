@@ -1,10 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#244c48"/>
-  <rect x="78" y="78" width="166" height="166" rx="30" fill="#f5f5f2"/>
-  <rect x="268" y="78" width="166" height="166" rx="30" fill="#8ed1b5"/>
-  <rect x="78" y="268" width="166" height="166" rx="30" fill="#b9c4ed"/>
-  <rect x="268" y="268" width="166" height="166" rx="30" fill="#f3c879"/>
-  <path d="M113 198c33-77 69-77 101 0M303 198c31-74 66-74 97 0M113 388c33-77 69-77 101 0M303 388c31-74 66-74 97 0" fill="none" stroke="#244c48" stroke-width="15" stroke-linecap="round"/>
-  <circle cx="178" cy="136" r="16" fill="#244c48"/><circle cx="368" cy="136" r="16" fill="#244c48"/>
-  <circle cx="178" cy="326" r="16" fill="#244c48"/><circle cx="368" cy="326" r="16" fill="#244c48"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sky" x1="0.43" y1="0" x2="0.55" y2="0.83">
+      <stop offset="0" stop-color="#2a59dd"/>
+      <stop offset=".17" stop-color="#8978da"/>
+      <stop offset=".34" stop-color="#ff7f78"/>
+      <stop offset=".51" stop-color="#ffb452"/>
+      <stop offset=".71" stop-color="#ffdb6f"/>
+    </linearGradient>
+    <clipPath id="mask">
+      <rect width="256" height="256" rx="56"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mask)">
+    <path fill="url(#sky)" d="M0 0H256V256H0Z"/>
+    <circle fill="#fff4c4" cx="128" cy="62" r="34"/>
+    <g transform="translate(0 43) rotate(-6 128 153)">
+      <path fill="#17132e" d="M-30 300Q18 180 30 68C32 45 44 40 61 51Q80 64 99 85Q128 80 157 85Q176 64 195 51C212 40 224 45 226 68Q238 180 286 300Z"/>
+      <circle fill="#fff4c4" cx="87" cy="148" r="27"/>
+      <circle fill="#17132e" cx="93" cy="142" r="15"/>
+      <circle fill="#fff4c4" cx="169" cy="148" r="27"/>
+      <circle fill="#17132e" cx="175" cy="142" r="15"/>
+    </g>
+  </g>
 </svg>
